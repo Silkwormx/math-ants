@@ -1,5 +1,7 @@
 # Math Ants: Build a Colony on Mars
 
+The home page is Mission K1, Counting the supply crates. It is live at https://silkwormx.github.io/math-ants/ . Jump to a run with `?run=1` through `?run=5`. Older practice levels stay at `levels.html`.
+
 Two ants were sent to build a habitat on Mars. Every piece is earned with math.
 
 Kepler (rust scarf, calm) and Comet (brass goggles, eager) are the same pair from [Colonies](https://github.com/Silkwormx/colonies). The pod landed. The plans did not. This time the missing manual is math. A child finishes a short round, and the habitat grows a piece: a path light, a ten-frame tank, a dome panel.

@@ -4,72 +4,37 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#1a0f0a" />
-<meta name="description" content="Math Ants: Build a Colony on Mars. Every piece of the habitat is earned with math." />
+<meta name="description" content="Math Ants: Build a Colony on Mars. Mission K1, Counting the supply crates." />
 <meta name="apple-mobile-web-app-title" content="Math Ants" />
 <title>Math Ants: Build a Colony on Mars</title>
 <link rel="manifest" href="manifest.json" />
 <link rel="icon" href="icons/icon-192.png" />
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="css/app.css" />
+<link rel="stylesheet" href="css/k1.css" />
 </head>
-<body data-page="home">
-<a class="skip" href="#start-link">Skip to start</a>
-<header class="topbar">
-  <a class="brand" href="index.html">Math Ants</a>
-  <nav>
-    <a href="levels.html">Levels</a>
-    <a href="habitat.html">Habitat</a>
-    <a href="about.html">Grown-ups</a>
-  </nav>
-</header>
-<section class="hero">
-  <img class="hero-photo" src="hero-landing.jpg" alt="Kepler and Comet in helmets beside their pod on Mars" />
-  <div class="hero-shade" aria-hidden="true"></div>
-  <div class="hero-copy">
-    <p class="eyebrow">Two ants. One habitat. No manual.</p>
-    <h1>Math Ants</h1>
-    <p class="tagline">Build a Colony on Mars</p>
+<body>
+<a class="skip" href="#go">Skip to the button</a>
+<button type="button" id="parent" aria-label="Grown-ups">Parent</button>
+<p id="words" aria-live="polite"></p>
+<div id="world"></div>
+<p id="fallback" hidden></p>
+<div id="bar">
+  <button type="button" id="ear" aria-label="Hear again"><span class="ear"></span></button>
+  <button type="button" id="go">Go</button>
+  <button type="button" id="comet" aria-label="Comet help"><img src="art/comet_portrait.jpg" alt="" /></button>
+</div>
+<a id="practice" href="levels.html">Practice</a>
+<section id="grown" hidden>
+  <h1>Grown-ups</h1>
+  <div class="switches">
+    <button type="button" id="sound-toggle" aria-pressed="true">Sound on</button>
+    <button type="button" id="motion-toggle" aria-pressed="false">Motion on</button>
   </div>
-  <div class="hero-foot">
-    <a class="cta" id="start-link" href="levels.html">Start building</a>
-    <p class="premise">The pod landed. The plans did not.</p>
-  </div>
+  <ul id="skills"></ul>
+  <button type="button" id="close-grown">Close</button>
+  <p><a href="levels.html">Old practice levels</a></p>
 </section>
-<main id="app">
-  <section class="section">
-    <h2>The habitat</h2>
-    <p class="lede">Kepler and Comet count, compare, and measure until the dome holds. Four short problems, then a new piece.</p>
-    <div class="habitat-preview" id="habitat-preview"></div>
-  </section>
-  <section class="section">
-    <h2>The crew</h2>
-    <div class="cast">
-      <article>
-        <img src="art/kepler_portrait.jpg" alt="Kepler, rust scarf, calm" />
-        <div>
-          <h3>Kepler</h3>
-          <p>Rust scarf. Counts twice. Says the seal holds when it does.</p>
-        </div>
-      </article>
-      <article>
-        <img src="art/comet_portrait.jpg" alt="Comet, brass goggles, eager" />
-        <div>
-          <h3>Comet</h3>
-          <p>Brass goggles. Ready to build it now. Five-star landings only.</p>
-        </div>
-      </article>
-    </div>
-  </section>
-  <section class="section">
-    <h2>Pick a grade</h2>
-    <div class="grades" id="grade-cards"></div>
-  </section>
-</main>
-<p class="foot"><a href="about.html">For grown-ups</a></p>
-<script type="module" src="js/pages.js"></script>
+<script type="module" src="js/k1.js"></script>
 <script>
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
 </script>
