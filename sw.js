@@ -1,4 +1,4 @@
-const CACHE = "math-ants-v4";
+const CACHE = "math-ants-v5";
 const SHELL = [
   "./",
   "./index.html",

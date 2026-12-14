@@ -169,11 +169,11 @@ function faces(dance) {
   return wrap;
 }
 
-function card(label) {
+function card(label, kind = "rover") {
   const node = document.createElement("div");
   node.className = "card";
   const rover = document.createElement("div");
-  rover.className = "rover";
+  rover.className = kind;
   rover.setAttribute("aria-hidden", "true");
   const text = document.createElement("p");
   text.className = "numeral";
@@ -231,9 +231,9 @@ function arm(text, help, onGo) {
   go.textContent = "Go";
 }
 
-async function jobCard(label, speech) {
+async function jobCard(label, speech, kind = "rover") {
   const box = stage();
-  box.appendChild(card(label));
+  box.appendChild(card(label, kind));
   await new Promise((resolve) => arm(speech, speech, resolve));
 }
 
@@ -499,7 +499,7 @@ function setSkill(code, status, note) {
 }
 
 async function run1() {
-  await jobCard("Fill rover", "The supply ship is here. Let's fill the rover.");
+  await jobCard("Ship", "The supply ship is here. Let's fill the rover.", "ship");
   await modelLoad(3);
   const guided = await childLoad(3, { glow: true, pop: true });
   const indie = await childLoad(5, { glow: false, pop: false });
