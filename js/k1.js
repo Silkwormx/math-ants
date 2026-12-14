@@ -454,17 +454,17 @@ async function pictureChoice(prompt, options) {
 }
 
 function crateIcon(mark) {
-  const wrap = document.createElement("span");
-  const crate = crateButton(0);
-  crate.disabled = true;
+  const crate = document.createElement("span");
+  crate.className = "crate";
+  crate.innerHTML = "<i></i>";
+  crate.setAttribute("aria-hidden", "true");
   if (mark) {
     const q = document.createElement("b");
     q.textContent = "?";
     q.style.cssText = "position:absolute;inset:0;display:grid;place-items:center;font-size:2rem";
     crate.appendChild(q);
   }
-  wrap.appendChild(crate);
-  return wrap;
+  return crate;
 }
 
 async function reflect() {
