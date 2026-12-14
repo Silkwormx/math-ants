@@ -118,6 +118,7 @@ button, a { font: inherit; color: inherit; }
 .rover::before { left: 24px; }
 .rover::after { right: 24px; }
 .ship { border-radius: 60px; background: #c9b8a4; }
+.ship::before { display: none; }
 .rover.rumble { animation: wobble 0.4s linear; }
 .rover.drive { transform: translateX(28px); }
 body.still .rover.drive { transform: none; }
