@@ -4,6 +4,7 @@ import { makeProblem } from "./problems.js";
 import { speak, quiet, chime, canSpeak } from "./speak.js";
 import { renderProblem } from "./scenes.js";
 import { scenicMarkup } from "./habitat.js";
+import { loadLessons, startLesson } from "./teach.js";
 
 const YES = ["Yes.", "That holds.", "Right start.", "Good.", "The habitat can use that."];
 const ROUNDS = 4;
@@ -310,7 +311,6 @@ function showDone() {
 }
 
 async function main() {
-  app.addEventListener("click", onBoardClick);
   state = loadProgress();
   try {
     data = await getStandards();
@@ -323,6 +323,20 @@ async function main() {
     app.innerHTML = `<section class="card"><h1>That level is not open yet.</h1><p><a class="cta" href="levels.html">Back to levels</a></p></section>`;
     return;
   }
+  const lessons = await loadLessons().catch(() => ({}));
+  if (lessons[level.code]) {
+    startLesson({
+      app,
+      level,
+      lesson: lessons[level.code],
+      state,
+      data,
+      voiceOn,
+      toggleVoice: soundToggle,
+    });
+    return;
+  }
+  app.addEventListener("click", onBoardClick);
   showStart();
 }
 

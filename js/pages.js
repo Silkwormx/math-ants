@@ -1,6 +1,7 @@
 import { getStandards, nextUp, playableLevels } from "./standards.js";
 import { loadProgress, clearProgress, isDone } from "./progress.js";
 import { renderHabitat, scenicMarkup, doneCount } from "./habitat.js";
+import { loadLessons } from "./teach.js";
 
 const page = document.body.dataset.page;
 
@@ -19,8 +20,9 @@ async function boot() {
     fail("The levels did not load. Open this site from a local server, not as a loose file.");
     return;
   }
+  const lessons = page === "levels" ? await loadLessons().catch(() => ({})) : {};
   if (page === "home") renderHome(data, state);
-  if (page === "levels") renderLevels(data, state);
+  if (page === "levels") renderLevels(data, state, lessons);
   if (page === "habitat") renderHabitatPage(data, state);
   if (page === "about") renderAbout(data);
 }
@@ -54,7 +56,7 @@ function renderHome(data, state) {
   }
 }
 
-function renderLevels(data, state) {
+function renderLevels(data, state, lessons) {
   const levels = playableLevels(data);
   const next = nextUp(data, state);
   const root = document.querySelector("#level-root");
@@ -91,9 +93,10 @@ function renderLevels(data, state) {
                 .map((level) => {
                   const done = isDone(state, level.code);
                   const up = next && next.code === level.code;
+                  const teach = lessons[level.code] ? `<span class="teach-flag">Teach</span>` : "";
                   return `<a class="level ${done ? "done" : ""} ${up ? "up-next" : ""}" href="play.html?code=${encodeURIComponent(level.code)}">
                     <span class="level-title">${level.title}</span>
-                    <span class="level-meta"><span class="code">${level.code}</span><span>${done ? level.piece : level.piece}</span></span>
+                    <span class="level-meta"><span class="code">${level.code}</span><span>${level.piece}</span>${teach}</span>
                     ${done ? `<span class="tick" aria-label="Built">Built</span>` : ""}
                   </a>`;
                 })

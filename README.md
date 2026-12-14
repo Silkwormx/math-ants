@@ -6,6 +6,8 @@ Kepler (rust scarf, calm) and Comet (brass goggles, eager) are the same pair fro
 
 Kindergarten and 1st grade can be played. Later grades are the same kind of entry in the level list, added when those rounds exist.
 
+Four kindergarten counting levels are teaching lessons, not only practice: K.CC.4a, K.CC.4b, K.CC.5, and K.CC.6. Each one follows SPARK. Set Up states the habitat mission. Power-Up is a three-tap warm-up. Adventure is Kepler modeling, then a guided try with Comet, then independent work with manipulatives. Reflect is how it felt plus one check. Kudos adds the habitat piece. The script for each lesson is an entry in `data/lessons.json`. Another level can use the same steps by adding an entry there. The runner is `js/teach.js`.
+
 ## Run it on this computer
 
 Nothing to install. The site is this folder.

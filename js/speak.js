@@ -14,14 +14,20 @@ function pickVoice() {
 }
 
 export function speak(text) {
-  if (!canSpeak() || !text) return;
+  if (!canSpeak() || !text) return Promise.resolve();
   const utter = new SpeechSynthesisUtterance(text);
   utter.rate = 0.92;
   utter.lang = "en-US";
   const voice = pickVoice();
   if (voice) utter.voice = voice;
   window.speechSynthesis.cancel();
+  const done = new Promise((resolve) => {
+    utter.onend = () => resolve();
+    utter.onerror = () => resolve();
+    window.setTimeout(resolve, 7000);
+  });
   window.speechSynthesis.speak(utter);
+  return done;
 }
 
 export function quiet() {

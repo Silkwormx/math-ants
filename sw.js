@@ -1,4 +1,4 @@
-const CACHE = "math-ants-v1";
+const CACHE = "math-ants-v2";
 const SHELL = [
   "./",
   "./index.html",
@@ -15,7 +15,9 @@ const SHELL = [
   "./js/progress.js",
   "./js/speak.js",
   "./js/standards.js",
+  "./js/teach.js",
   "./data/standards.json",
+  "./data/lessons.json",
   "./manifest.json",
   "./hero-landing.jpg",
   "./hero-someday.jpg",

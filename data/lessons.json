@@ -1,0 +1,238 @@
+{
+  "K.CC.4a": {
+    "setup": {
+      "mission": "The greenhouse needs a panel in every opening.",
+      "goal": "Tap each panel once.",
+      "speak": "The greenhouse needs a panel in every opening. Tap each panel one time. One tap. One panel."
+    },
+    "powerUp": {
+      "kind": "tap",
+      "glyph": "rock",
+      "count": 3,
+      "prompt": "Tap each rock.",
+      "speak": "Warm up. Tap each rock one time.",
+      "remodel": "One tap for each rock. Tap a rock that is still dark."
+    },
+    "model": [
+      {
+        "kind": "tap",
+        "glyph": "panel",
+        "count": 3,
+        "beats": [
+          { "say": "Watch. I tap one panel. It lights. That is number one.", "act": "count" },
+          { "say": "I do not tap a lit panel again. Each panel gets one number.", "act": "hold" }
+        ]
+      }
+    ],
+    "guided": [
+      {
+        "kind": "tap",
+        "glyph": "panel",
+        "count": 4,
+        "prompt": "Tap each panel.",
+        "speak": "Your turn. Tap each dark panel once.",
+        "remodel": "A lit panel already has a number. Tap a dark panel."
+      }
+    ],
+    "independent": [
+      {
+        "kind": "tap",
+        "glyph": "panel",
+        "count": 5,
+        "prompt": "Tap each panel.",
+        "speak": "You count the greenhouse panels. Tap each one once.",
+        "remodel": "Each panel gets one tap. Tap a dark panel."
+      }
+    ],
+    "reflect": {
+      "check": {
+        "kind": "tap",
+        "glyph": "panel",
+        "count": 3,
+        "prompt": "Tap each panel.",
+        "speak": "One check. Tap each panel once.",
+        "remodel": "One tap. One panel."
+      }
+    },
+    "kudos": "The marker flags are up. Every panel was counted once."
+  },
+  "K.CC.4b": {
+    "setup": {
+      "mission": "A dust gust scattered the supply crates.",
+      "goal": "The last number tells how many.",
+      "speak": "The wind moved the crates. Count them. The last number you say tells how many. Moving them does not change that."
+    },
+    "powerUp": {
+      "kind": "tap",
+      "glyph": "crate",
+      "count": 3,
+      "prompt": "Tap each crate.",
+      "speak": "Warm up. Tap each crate once.",
+      "remodel": "Tap each crate one time."
+    },
+    "model": [
+      {
+        "kind": "last",
+        "glyph": "crate",
+        "count": 4,
+        "beats": [
+          { "say": "I count in a line. One, two, three, four. The last number is four.", "act": "count" },
+          { "say": "I move them. One, two, three, four. Still four. The last number tells how many.", "act": "scatter" }
+        ]
+      }
+    ],
+    "guided": [
+      {
+        "kind": "last",
+        "glyph": "crate",
+        "count": 4,
+        "layout": "line",
+        "prompt": "Tap each crate.",
+        "speak": "Count the crates. Then tell how many.",
+        "remodel": "You said the numbers in order. The last number is how many, even after they move."
+      }
+    ],
+    "independent": [
+      {
+        "kind": "last",
+        "glyph": "crate",
+        "count": 5,
+        "layout": "scatter",
+        "prompt": "Tap each crate.",
+        "speak": "They are scattered. Tap each one. The last number tells how many.",
+        "remodel": "Count each crate once. The last number is how many crates."
+      }
+    ],
+    "reflect": {
+      "check": {
+        "kind": "last",
+        "glyph": "crate",
+        "count": 3,
+        "layout": "scatter",
+        "prompt": "Tap each crate.",
+        "speak": "One check. The last number tells how many.",
+        "remodel": "The last number you say is how many."
+      }
+    },
+    "kudos": "The twin crates are up. The last number still tells how many."
+  },
+  "K.CC.5": {
+    "setup": {
+      "mission": "The greenhouse needs panels before night.",
+      "goal": "Count to answer how many.",
+      "speak": "The greenhouse needs panels. Count them, and count out the number Kepler asks for."
+    },
+    "powerUp": {
+      "kind": "tap",
+      "glyph": "panel",
+      "count": 3,
+      "prompt": "Tap each panel.",
+      "speak": "Warm up. Tap each panel once.",
+      "remodel": "Tap each panel one time."
+    },
+    "model": [
+      {
+        "kind": "fill",
+        "glyph": "panel",
+        "target": 4,
+        "beats": [
+          { "say": "Kepler needs four panels. I move one panel into each spot. One, two, three, four.", "act": "fill" },
+          { "say": "Four spots are full. How many panels? Four.", "act": "hold" }
+        ]
+      }
+    ],
+    "guided": [
+      {
+        "kind": "fill",
+        "glyph": "panel",
+        "target": 5,
+        "prompt": "Fill 5 spots.",
+        "speak": "The greenhouse needs five panels. Tap panels into the spots. Then tap Done.",
+        "remodel": "Count the panels in the tray. Keep going until there are five."
+      }
+    ],
+    "independent": [
+      {
+        "kind": "last",
+        "glyph": "panel",
+        "count": 6,
+        "layout": "scatter",
+        "prompt": "How many panels?",
+        "speak": "These panels are scattered. Tap each one. How many are there?",
+        "remodel": "Touch every panel once. The last number answers how many."
+      }
+    ],
+    "reflect": {
+      "check": {
+        "kind": "fill",
+        "glyph": "panel",
+        "target": 4,
+        "prompt": "Fill 4 spots.",
+        "speak": "One check. Put four panels in the tray.",
+        "remodel": "Count the panels you moved. The greenhouse needs four."
+      }
+    },
+    "kudos": "The rock bins are up. You counted the panels the greenhouse needed."
+  },
+  "K.CC.6": {
+    "setup": {
+      "mission": "Two piles of water drums for the tank.",
+      "goal": "Which pile has more?",
+      "speak": "Two piles of water drums. Match them. The pile with one left over has more."
+    },
+    "powerUp": {
+      "kind": "tap",
+      "glyph": "drum",
+      "count": 3,
+      "prompt": "Tap each drum.",
+      "speak": "Warm up. Tap each drum once.",
+      "remodel": "Tap each drum one time."
+    },
+    "model": [
+      {
+        "kind": "match",
+        "glyph": "drum",
+        "left": 3,
+        "right": 1,
+        "beats": [
+          { "say": "I match one drum from each pile.", "act": "pairs" },
+          { "say": "This pile has drums left over. That pile has more.", "act": "hold" }
+        ]
+      }
+    ],
+    "guided": [
+      {
+        "kind": "match",
+        "glyph": "drum",
+        "left": 3,
+        "right": 2,
+        "prompt": "Match the drums.",
+        "speak": "Tap one drum on each side to make a match. Then tap the side that has more.",
+        "remodel": "Match one with one. The side with a drum left over has more."
+      }
+    ],
+    "independent": [
+      {
+        "kind": "match",
+        "glyph": "drum",
+        "left": 4,
+        "right": 3,
+        "prompt": "Which has more?",
+        "speak": "Match the drums. Which pile has more?",
+        "remodel": "A drum with no partner means that side has more."
+      }
+    ],
+    "reflect": {
+      "check": {
+        "kind": "match",
+        "glyph": "drum",
+        "left": 2,
+        "right": 2,
+        "prompt": "Match the drums.",
+        "speak": "One check. Match them. Are they the same, or does one side have more?",
+        "remodel": "Every drum has a partner. The piles are the same."
+      }
+    },
+    "kudos": "The balance shelf is up. You can tell which pile has more."
+  }
+}
