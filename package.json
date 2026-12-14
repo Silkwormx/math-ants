@@ -1,5 +1,5 @@
 {
-  "name": "colonies-math",
+  "name": "math-ants",
   "private": true,
   "type": "module",
   "description": "Static kids' math app. No build step. Open with any static file server."

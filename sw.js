@@ -1,4 +1,4 @@
-const CACHE = "colonies-math-v3";
+const CACHE = "math-ants-v1";
 const SHELL = [
   "./",
   "./index.html",

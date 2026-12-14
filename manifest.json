@@ -1,7 +1,7 @@
 {
-  "name": "Colonies",
-  "short_name": "Colonies",
-  "description": "Kepler and Comet build a habitat on Mars. Every piece is earned with math.",
+  "name": "Math Ants: Build a Colony on Mars",
+  "short_name": "Math Ants",
+  "description": "Math Ants: Build a Colony on Mars. Every piece of the habitat is earned with math.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

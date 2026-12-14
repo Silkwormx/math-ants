@@ -1,4 +1,4 @@
-# Colonies
+# Math Ants: Build a Colony on Mars
 
 Two ants were sent to build a habitat on Mars. Every piece is earned with math.
 

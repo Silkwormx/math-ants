@@ -76,7 +76,7 @@ function showStart() {
     firstTry = 0;
     beginRound();
   });
-  document.title = `${level.title} · Colonies`;
+  document.title = `${level.title} · Math Ants: Build a Colony on Mars`;
 }
 
 function beginRound() {
@@ -306,7 +306,7 @@ function showDone() {
     </section>`;
   bindSound();
   if (voiceOn()) speak(`${level.piece} is up.`);
-  document.title = `${level.piece} · Colonies`;
+  document.title = `${level.piece} · Math Ants: Build a Colony on Mars`;
 }
 
 async function main() {
