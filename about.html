@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#1a0f0a" />
+<title>For grown-ups · Colonies</title>
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" href="icons/icon-192.png" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/app.css" />
+</head>
+<body data-page="about">
+<a class="skip" href="#about">Skip to the note</a>
+<header class="topbar">
+  <a class="brand" href="index.html">Colonies</a>
+  <nav>
+    <a href="levels.html">Levels</a>
+    <a href="habitat.html">Habitat</a>
+    <a href="about.html" aria-current="page">Grown-ups</a>
+  </nav>
+</header>
+<main class="page prose" id="app">
+  <article id="about">
+    <p class="eyebrow">For grown-ups</p>
+    <h1>How the habitat gets built</h1>
+    <p id="counts">Loading the map…</p>
+    <p>Kepler and Comet are the same two ants from Colonies. This time the missing manual is a math curriculum. Children do not read a long story first. They solve a short round, and the Mars habitat grows a piece.</p>
+    <h2>A round</h2>
+    <ul>
+      <li>Four problems. No timer.</li>
+      <li>Pictures first. A Hear it button reads the prompt aloud.</li>
+      <li>A wrong tap says “not yet” and leaves the problem up. After a second miss, the answer is shown and the round moves on.</li>
+      <li>Finishing the round earns the piece, even if some problems needed a look. The work is the point.</li>
+    </ul>
+    <h2>The path</h2>
+    <p>Levels follow the sheet for kindergarten, then 1st grade. Inside each grade the domains run Counting &amp; Cardinality (kindergarten), Operations &amp; Algebraic Thinking, Number &amp; Operations in Base Ten, Measurement &amp; Data, Geometry.</p>
+    <p>Every level stays open. The highlighted card is the suggested next step. A teacher can jump to the standard a child needs. The small code on each card, such as K.CC.5, is the Common Core code.</p>
+    <h2>On this device</h2>
+    <p>Progress stays in this browser. It does not make an account and it does not leave the device. Sound can be turned off on the play screen. Headphones help in a classroom.</p>
+    <p><a class="cta" href="levels.html">Open the levels</a></p>
+  </article>
+</main>
+<script type="module" src="js/pages.js"></script>
+<script>
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
+</script>
+</body>
+</html>

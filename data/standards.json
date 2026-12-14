@@ -1,0 +1,1003 @@
+{
+  "source": "Common Core kindergarten and 1st grade standards from data/math-standards-K5.xlsx. Add later grades as more objects in levels; the app does not hard-code the grade list.",
+  "premise": "Kepler and Comet build a habitat on Mars. Every piece is earned by solving math.",
+  "roundsPerLevel": 4,
+  "levelCount": 49,
+  "playableCount": 49,
+  "levels": [
+    {
+      "order": 1,
+      "code": "K.CC.1",
+      "sheetCode": "K.CC.1",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Counting & Cardinality",
+      "domainId": "CC",
+      "statement": "Count to 100 by ones and by tens.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Count on",
+      "piece": "Path lights",
+      "glyph": "light",
+      "activity": {
+        "engine": "sequence",
+        "modes": [
+          "ones",
+          "tens"
+        ],
+        "lo": 1,
+        "hi": 100
+      }
+    },
+    {
+      "order": 2,
+      "code": "K.CC.2",
+      "sheetCode": "K.CC.2",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Counting & Cardinality",
+      "domainId": "CC",
+      "statement": "Count forward beginning from a given number within the known sequence (instead of having to begin at 1).",
+      "playable": true,
+      "rounds": 4,
+      "title": "Start here",
+      "piece": "Step stones",
+      "glyph": "stone",
+      "activity": {
+        "engine": "sequence",
+        "modes": [
+          "from"
+        ],
+        "lo": 1,
+        "hi": 30
+      }
+    },
+    {
+      "order": 3,
+      "code": "K.CC.3",
+      "sheetCode": "K.CC.3",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Counting & Cardinality",
+      "domainId": "CC",
+      "statement": "Write numbers from 0 to 20. Represent a number of objects with a written numeral 0-20 (with 0 representing a count of no objects).",
+      "playable": true,
+      "rounds": 4,
+      "title": "Which number?",
+      "piece": "Number stones",
+      "glyph": "stone",
+      "activity": {
+        "engine": "numeral",
+        "min": 0,
+        "max": 20
+      }
+    },
+    {
+      "order": 4,
+      "code": "K.CC.4",
+      "sheetCode": "K.CC.4",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Counting & Cardinality",
+      "domainId": "CC",
+      "statement": "Understand the relationship between numbers & quantities; connect counting to cardinality.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Count the rocks",
+      "piece": "Counting rope",
+      "glyph": "rope",
+      "activity": {
+        "engine": "count",
+        "min": 1,
+        "max": 10,
+        "arrangements": [
+          "line"
+        ]
+      }
+    },
+    {
+      "order": 5,
+      "code": "K.CC.4a",
+      "sheetCode": "K.CC.4a",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Counting & Cardinality",
+      "domainId": "CC",
+      "statement": "When counting objects, say the number names in the standard order, pairing each object with one and only one number name & each number name with one & only one object.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Tap each one",
+      "piece": "Marker flags",
+      "glyph": "flag",
+      "activity": {
+        "engine": "tapEach",
+        "min": 3,
+        "max": 8
+      }
+    },
+    {
+      "order": 6,
+      "code": "K.CC.4b",
+      "sheetCode": "K.CC.4b",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Counting & Cardinality",
+      "domainId": "CC",
+      "statement": "Understand that the last number name said tells the number of objects counted. The number of objects is the same regardless of their arrangement or the order in which they were counted.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Same how many",
+      "piece": "Twin crates",
+      "glyph": "crate",
+      "activity": {
+        "engine": "sameCount",
+        "min": 1,
+        "max": 9
+      }
+    },
+    {
+      "order": 7,
+      "code": "K.CC.4c",
+      "sheetCode": "K.CC.4c",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Counting & Cardinality",
+      "domainId": "CC",
+      "statement": "Understand that each successive number name refers to a quantity that is one larger.",
+      "playable": true,
+      "rounds": 4,
+      "title": "One more",
+      "piece": "Extra brick",
+      "glyph": "brick",
+      "activity": {
+        "engine": "oneMore",
+        "min": 1,
+        "max": 9
+      }
+    },
+    {
+      "order": 8,
+      "code": "K.CC.5",
+      "sheetCode": "K.CC.5",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Counting & Cardinality",
+      "domainId": "CC",
+      "statement": "Count to answer \"how many?\" questions about as many as 20 things arranged in a line, a rectangular array, or a circle, or as many as 10 things in a scattered configuration; given a number from 1-20, count out that many objects.",
+      "playable": true,
+      "rounds": 4,
+      "title": "How many?",
+      "piece": "Rock bins",
+      "glyph": "crate",
+      "activity": {
+        "engine": "howMany",
+        "min": 1,
+        "max": 20,
+        "scatterMax": 10
+      }
+    },
+    {
+      "order": 9,
+      "code": "K.CC.6",
+      "sheetCode": "K.CC.6",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Counting & Cardinality",
+      "domainId": "CC",
+      "statement": "Identify whether the number of objects in one group is greater than, less than, or equal to the number of objects in another group, e.g., by using matching and counting strategies.",
+      "playable": true,
+      "rounds": 4,
+      "title": "More or less",
+      "piece": "Balance shelf",
+      "glyph": "shelf",
+      "activity": {
+        "engine": "compareGroups",
+        "min": 1,
+        "max": 10
+      }
+    },
+    {
+      "order": 10,
+      "code": "K.CC.7",
+      "sheetCode": "K.CC.7",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Counting & Cardinality",
+      "domainId": "CC",
+      "statement": "Compare two numbers between 1 and 10 presented as written numerals.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Which is bigger?",
+      "piece": "Number posts",
+      "glyph": "gate",
+      "activity": {
+        "engine": "compareNumbers",
+        "digits": 1,
+        "lo": 1,
+        "hi": 10,
+        "symbols": false
+      }
+    },
+    {
+      "order": 11,
+      "code": "K.OA.1",
+      "sheetCode": "K.OA.1",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Operations & Algebraic Thinking",
+      "domainId": "OA",
+      "statement": "Represent addition and subtraction with objects, fingers, mental images, drawings, sounds (*e.g., claps), acting out situations, verbal explanations, expressions, or equations.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Put together",
+      "piece": "Supply hatch",
+      "glyph": "hatch",
+      "activity": {
+        "engine": "story",
+        "min": 1,
+        "max": 5,
+        "kinds": [
+          "add",
+          "sub"
+        ]
+      }
+    },
+    {
+      "order": 12,
+      "code": "K.OA.2",
+      "sheetCode": "K.OA.2",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Operations & Algebraic Thinking",
+      "domainId": "OA",
+      "statement": "Solve addition and subtraction word problems, and add and subtract within 10, (e.g., by using objects or drawings to represent the problem.)",
+      "playable": true,
+      "rounds": 4,
+      "title": "Story math",
+      "piece": "Story bench",
+      "glyph": "bench",
+      "activity": {
+        "engine": "story",
+        "min": 1,
+        "max": 10,
+        "kinds": [
+          "add",
+          "sub"
+        ]
+      }
+    },
+    {
+      "order": 13,
+      "code": "K.OA.3",
+      "sheetCode": "K.OA.3",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Operations & Algebraic Thinking",
+      "domainId": "OA",
+      "statement": "Decompose numbers less than or equal to 10 into pairs in more than one way, (e.g., by using objects or drawings, and record each decomposition by a drawing or equation (e.g., 5=2+3 and 5=4+1).)",
+      "playable": true,
+      "rounds": 4,
+      "title": "Break apart",
+      "piece": "Split tank",
+      "glyph": "tank",
+      "activity": {
+        "engine": "decompose",
+        "min": 3,
+        "max": 10
+      }
+    },
+    {
+      "order": 14,
+      "code": "K.OA.4",
+      "sheetCode": "K.OA.4",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Operations & Algebraic Thinking",
+      "domainId": "OA",
+      "statement": "For any number from 1 to 9, find the number that makes 10 when added to the given number, (e.g., by using objects or drawings, and record the answer with a drawing or equation.)",
+      "playable": true,
+      "rounds": 4,
+      "title": "Make ten",
+      "piece": "Ten-frame tank",
+      "glyph": "tank",
+      "activity": {
+        "engine": "makeTen",
+        "mode": "fill"
+      }
+    },
+    {
+      "order": 15,
+      "code": "K.OA.5",
+      "sheetCode": "K.OA.5",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Operations & Algebraic Thinking",
+      "domainId": "OA",
+      "statement": "Fluently add and subtract within 5.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Facts within 5",
+      "piece": "Snack locker",
+      "glyph": "crate",
+      "activity": {
+        "engine": "equation",
+        "mode": "fluency",
+        "max": 5,
+        "dots": true
+      }
+    },
+    {
+      "order": 16,
+      "code": "K.NBT.1",
+      "sheetCode": "K.NBT.1",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Number & Operations in Base Ten",
+      "domainId": "NBT",
+      "statement": "Compose and decompose numbers from 11 to 19 into ten ones and some further ones, e.g., by using objects or drawings, and record each composition or decomposition by a drawing or equation (e.g., 18 = 10 + 9); understand that these numbers are composed of ten ones and one, two, three, four five, six, seven, eight, or nine ones.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Ten and some more",
+      "piece": "Teen shelter",
+      "glyph": "shelter",
+      "activity": {
+        "engine": "teen",
+        "min": 11,
+        "max": 19
+      }
+    },
+    {
+      "order": 17,
+      "code": "K.MD.1",
+      "sheetCode": "K.MD.1",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Measurement & Data",
+      "domainId": "MD",
+      "statement": "Describe measurable attributes of objects, such as length or weight. Describe several measurable attributes of a single object.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Length or weight",
+      "piece": "Measure pegs",
+      "glyph": "ruler",
+      "activity": {
+        "engine": "attribute"
+      }
+    },
+    {
+      "order": 18,
+      "code": "K.MD.2",
+      "sheetCode": "K.MD.2",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Measurement & Data",
+      "domainId": "MD",
+      "statement": "Directly compare two objects with a measurable attribute in common, to see which object has \"more of\" / \"less of\" the attribute, and describe the difference. For example, directly compare the heights of two children and describe one child as taller/shorter.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Longer or shorter",
+      "piece": "Long beam",
+      "glyph": "beam",
+      "activity": {
+        "engine": "length",
+        "mode": "compare2"
+      }
+    },
+    {
+      "order": 19,
+      "code": "K.MD.3",
+      "sheetCode": "K.MD.3",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Measurement & Data",
+      "domainId": "MD",
+      "statement": "Classify objects into given categories; count the numbers of objects in each category and sort the categories by count.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Sort and count",
+      "piece": "Sort bins",
+      "glyph": "crate",
+      "activity": {
+        "engine": "sort"
+      }
+    },
+    {
+      "order": 20,
+      "code": "K.G.1",
+      "sheetCode": "K.G.1",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Geometry",
+      "domainId": "G",
+      "statement": "Describe objects in the environment using names of shapes, and describe the relative positions of these objects using terms such as above, below, beside, in front of, behind, and next to.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Where is it?",
+      "piece": "Marker posts",
+      "glyph": "flag",
+      "activity": {
+        "engine": "position"
+      }
+    },
+    {
+      "order": 21,
+      "code": "K.G.2",
+      "sheetCode": "K.G.2",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Geometry",
+      "domainId": "G",
+      "statement": "Correctly name shapes regardless of their orientations or overall size.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Name the shape",
+      "piece": "Shape windows",
+      "glyph": "window",
+      "activity": {
+        "engine": "shape",
+        "mode": "name"
+      }
+    },
+    {
+      "order": 22,
+      "code": "K.G.3",
+      "sheetCode": "K.G.3",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Geometry",
+      "domainId": "G",
+      "statement": "Identify shapes as two-dimensional (lying in a plane, \"flat\") or three dimensional (\"solid\").",
+      "playable": true,
+      "rounds": 4,
+      "title": "Flat or solid",
+      "piece": "Flat panels",
+      "glyph": "panel",
+      "activity": {
+        "engine": "shape",
+        "mode": "flatSolid"
+      }
+    },
+    {
+      "order": 23,
+      "code": "K.G.4",
+      "sheetCode": "K.G.4",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Geometry",
+      "domainId": "G",
+      "statement": "Analyze and compare two-and three-dimensional shapes, in different sizes and orientations, using informal language to describe their similarities, differences, parts ( e.g., number of sides and vertices/\"corners\") and other attributes (e.g., having sides of equal length).",
+      "playable": true,
+      "rounds": 4,
+      "title": "Sides and corners",
+      "piece": "Corner braces",
+      "glyph": "brace",
+      "activity": {
+        "engine": "shape",
+        "mode": "parts"
+      }
+    },
+    {
+      "order": 24,
+      "code": "K.G.5",
+      "sheetCode": "K.G.5",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Geometry",
+      "domainId": "G",
+      "statement": "Model shapes in the world by building shapes from components (e.g., sticks and clay balls) and drawing shapes.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Build the shape",
+      "piece": "Stick frame",
+      "glyph": "frame",
+      "activity": {
+        "engine": "shape",
+        "mode": "build"
+      }
+    },
+    {
+      "order": 25,
+      "code": "K.G.6",
+      "sheetCode": "K.G.6",
+      "grade": 0,
+      "gradeLabel": "Kindergarten",
+      "domain": "Geometry",
+      "domainId": "G",
+      "statement": "Compose simple shapes to form larger shapes. For example, \"Can you join these two triangles with full sides touching to make a rectangle?\"",
+      "playable": true,
+      "rounds": 4,
+      "title": "Join shapes",
+      "piece": "Dome panel",
+      "glyph": "panel",
+      "activity": {
+        "engine": "shape",
+        "mode": "compose"
+      }
+    },
+    {
+      "order": 26,
+      "code": "1.OA.1",
+      "sheetCode": "1.OA.1",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Operations & Algebraic Thinking",
+      "domainId": "OA",
+      "statement": "Use addition and subtraction within 20 to solve word problems involving situations of adding to, taking from, putting together, taking apart, and comparing, with unknowns in all positions, e.g., by using objects, drawings, and equations with a symbol for the unknown number to represent the problem.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Picture problems",
+      "piece": "Workshop table",
+      "glyph": "bench",
+      "activity": {
+        "engine": "story",
+        "min": 1,
+        "max": 20,
+        "kinds": [
+          "add",
+          "sub",
+          "compare"
+        ]
+      }
+    },
+    {
+      "order": 27,
+      "code": "1.OA.2",
+      "sheetCode": "1.OA.2",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Operations & Algebraic Thinking",
+      "domainId": "OA",
+      "statement": "Solve word problems that call for addition of three whole numbers whose sum is less than or equal to 20, e.g., by using objects, drawings, and equations with a symbol for the unknown number to represent the problem.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Three groups",
+      "piece": "Triple crate",
+      "glyph": "crate",
+      "activity": {
+        "engine": "story",
+        "min": 1,
+        "max": 9,
+        "kinds": [
+          "three"
+        ]
+      }
+    },
+    {
+      "order": 28,
+      "code": "1.OA.3",
+      "sheetCode": "1.OA.3",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Operations & Algebraic Thinking",
+      "domainId": "OA",
+      "statement": "Apply properties of operations as strategies to add and subtract. Examples: If 8 + 3 = 11 is known, then 3 + 8 = 11 is also known.(Commutative property of addition.) To add 2 + 6 + 4, the second two numbers can be added to make a ten, so 2 + 6+4=2 + 10=12. (Associative property of addition).",
+      "playable": true,
+      "rounds": 4,
+      "title": "Turn it around",
+      "piece": "Swap hatch",
+      "glyph": "hatch",
+      "activity": {
+        "engine": "equation",
+        "mode": "commutative"
+      }
+    },
+    {
+      "order": 29,
+      "code": "1.OA.4",
+      "sheetCode": "1.OA.4",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Operations & Algebraic Thinking",
+      "domainId": "OA",
+      "statement": "Understand subtraction as an unknown-addend problem. For example, subtract 10-8 by finding the number that makes 10 when added to 8.",
+      "playable": true,
+      "rounds": 4,
+      "title": "What makes it",
+      "piece": "Missing brick",
+      "glyph": "brick",
+      "activity": {
+        "engine": "equation",
+        "mode": "missing",
+        "style": "unknownAddend",
+        "max": 20
+      }
+    },
+    {
+      "order": 30,
+      "code": "1.OA.5",
+      "sheetCode": "1.OA.5",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Operations & Algebraic Thinking",
+      "domainId": "OA",
+      "statement": "Relate counting to addition and subtraction (e.g., by counting on 2 to add2).",
+      "playable": true,
+      "rounds": 4,
+      "title": "Count on",
+      "piece": "Count-on path",
+      "glyph": "path",
+      "activity": {
+        "engine": "numberLine",
+        "mode": "jump",
+        "lo": 1,
+        "hi": 20
+      }
+    },
+    {
+      "order": 31,
+      "code": "1.OA.6",
+      "sheetCode": "1.OA.6",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Operations & Algebraic Thinking",
+      "domainId": "OA",
+      "statement": "Add and subtract within 20, demonstrating fluency for addition & subtraction within 10. Use strategies such as counting on; making ten (e.g., 8+6=8+2+4=10+4=14); decomposing a number leading to a ten (e.g., 13-4=13-3-1=10-1=9); using the relationship between addition and subtraction (e.g.,knowing that 8+4=12, one knows 12-8=4); and creating equivalent but easier or known sums (e.g., adding 6+7 by creating the known equivalent 6+6+1=12+1=13).",
+      "playable": true,
+      "rounds": 4,
+      "title": "Make a ten",
+      "piece": "Ten bridge",
+      "glyph": "bridge",
+      "activity": {
+        "engine": "equation",
+        "mode": "makeTen"
+      }
+    },
+    {
+      "order": 32,
+      "code": "1.OA.7",
+      "sheetCode": "1.OA.7",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Operations & Algebraic Thinking",
+      "domainId": "OA",
+      "statement": "Understand the meaning of the equal sign, and determine if equations involving addition and subtraction are true or false. For example, which of the following equations are true and which are false? 6=6, 7=8-1, 5+2=2+5, 4+1=5+2.",
+      "playable": true,
+      "rounds": 4,
+      "title": "True or false",
+      "piece": "Equal-sign bell",
+      "glyph": "bell",
+      "activity": {
+        "engine": "equation",
+        "mode": "trueFalse"
+      }
+    },
+    {
+      "order": 33,
+      "code": "1.OA.8",
+      "sheetCode": "1.OA.8",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Operations & Algebraic Thinking",
+      "domainId": "OA",
+      "statement": "Determine the unknown whole number in an addition or subtraction equation relating three whole numbers. For example, determine the unknown number that makes the equation true in each of the equations 8+?=11, 5= -3, 6+6=",
+      "playable": true,
+      "rounds": 4,
+      "title": "Find the missing",
+      "piece": "Mystery bin",
+      "glyph": "crate",
+      "activity": {
+        "engine": "equation",
+        "mode": "missing",
+        "max": 20
+      }
+    },
+    {
+      "order": 34,
+      "code": "1.NBT.1",
+      "sheetCode": "1.NBT.1",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Number & Operations in Base Ten",
+      "domainId": "NBT",
+      "statement": "Count to 120, starting at any number less than 120. In this range, read and write numerals and represent a number of objects with a written numeral.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Past 100",
+      "piece": "Hundred steps",
+      "glyph": "path",
+      "activity": {
+        "engine": "sequence",
+        "modes": [
+          "from"
+        ],
+        "lo": 1,
+        "hi": 120
+      }
+    },
+    {
+      "order": 35,
+      "code": "1.NBT.2",
+      "sheetCode": "1.NBT.2",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Number & Operations in Base Ten",
+      "domainId": "NBT",
+      "statement": "Understand that the two digits of two-digit number represent amounts of tens and ones. Understand the following as special cases:",
+      "playable": true,
+      "rounds": 4,
+      "title": "Tens and ones",
+      "piece": "Ten-rods",
+      "glyph": "rod",
+      "activity": {
+        "engine": "place",
+        "mode": "blocks",
+        "digits": 2
+      }
+    },
+    {
+      "order": 36,
+      "code": "1.NBT.2a",
+      "sheetCode": "1.NBT.2a",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Number & Operations in Base Ten",
+      "domainId": "NBT",
+      "statement": "10 can be thought of as a bundle of ten ones -- called a \"ten.\"",
+      "playable": true,
+      "rounds": 4,
+      "title": "A bundle of ten",
+      "piece": "Ten bundle",
+      "glyph": "bundle",
+      "activity": {
+        "engine": "place",
+        "mode": "bundle"
+      }
+    },
+    {
+      "order": 37,
+      "code": "1.NBT.2b",
+      "sheetCode": "1.NBT.2b",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Number & Operations in Base Ten",
+      "domainId": "NBT",
+      "statement": "The numbers from 11 to 19 are composed of a ten and one, two, three, four, five, six, seven, eight, or nine ones.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Teen numbers",
+      "piece": "Teen racks",
+      "glyph": "rack",
+      "activity": {
+        "engine": "place",
+        "mode": "teens"
+      }
+    },
+    {
+      "order": 38,
+      "code": "1.NBT.2c",
+      "sheetCode": "1.NBT.2c",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Number & Operations in Base Ten",
+      "domainId": "NBT",
+      "statement": "The numbers 10, 20, 30, 40, 50 , 60, 70, 80, 90 refer to one, two, three, four, five, six, seven, eight, or nine tens (and 0 ones).",
+      "playable": true,
+      "rounds": 4,
+      "title": "Groups of ten",
+      "piece": "Ten stacks",
+      "glyph": "rod",
+      "activity": {
+        "engine": "place",
+        "mode": "tens"
+      }
+    },
+    {
+      "order": 39,
+      "code": "1.NBT.3",
+      "sheetCode": "1.NBT.3",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Number & Operations in Base Ten",
+      "domainId": "NBT",
+      "statement": "Compare two two-digit numbers based on meanings of the tens and ones digits, recording the results of comparisons with the symbols >, =, and <.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Compare",
+      "piece": "Compare gate",
+      "glyph": "gate",
+      "activity": {
+        "engine": "compareNumbers",
+        "digits": 2,
+        "lo": 10,
+        "hi": 99,
+        "symbols": true
+      }
+    },
+    {
+      "order": 40,
+      "code": "1.NBT.4",
+      "sheetCode": "1.NBT.4",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Number & Operations in Base Ten",
+      "domainId": "NBT",
+      "statement": "Add within 100, including adding a two-digit number and a one-digit number, and adding a two-digit number and a multiple of 10, using concrete models or drawings and strategies based on place value, properties of operations, and/or the relationship between addition and subtraction; relate the strategy to a written method and explain the reasoning used. Understand that in adding two-digit numbers, one adds tens and tens, ones and ones; and sometimes it is necessary to compose a ten.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Add the tens",
+      "piece": "Add-on bay",
+      "glyph": "bay",
+      "activity": {
+        "engine": "place",
+        "mode": "add"
+      }
+    },
+    {
+      "order": 41,
+      "code": "1.NBT.5",
+      "sheetCode": "1.NBT.5",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Number & Operations in Base Ten",
+      "domainId": "NBT",
+      "statement": "Given a two-digit number, mentally find 10 more or 10 less than the number, without having to count; explain the reasoning used.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Ten more",
+      "piece": "Ten-step ladder",
+      "glyph": "ladder",
+      "activity": {
+        "engine": "place",
+        "mode": "tenMore",
+        "step": 10
+      }
+    },
+    {
+      "order": 42,
+      "code": "1.NBT.6",
+      "sheetCode": "1.NBT.6",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Number & Operations in Base Ten",
+      "domainId": "NBT",
+      "statement": "Subtract multiples of 10 in the range 10-90 from multiples of 10 in the range 10-90 (positive or zero differences), using concrete models or drawings and strategies based on place value, properties of operations, and/or the relationship between addition and subtraction; relate the strategy to a written method and explain the reasoning used.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Take away tens",
+      "piece": "Empty racks",
+      "glyph": "rack",
+      "activity": {
+        "engine": "place",
+        "mode": "subTens"
+      }
+    },
+    {
+      "order": 43,
+      "code": "1.MD.1",
+      "sheetCode": "1.MD.1",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Measurement & Data",
+      "domainId": "MD",
+      "statement": "Order three objects by length; compare the lengths of two objects indirectly by using a third object.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Order by length",
+      "piece": "Three beams",
+      "glyph": "beam",
+      "activity": {
+        "engine": "length",
+        "mode": "order3"
+      }
+    },
+    {
+      "order": 44,
+      "code": "1.MD.2",
+      "sheetCode": "1.MD.2",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Measurement & Data",
+      "domainId": "MD",
+      "statement": "Express the length of an object as a whole number of length units, by laying multiple copies of a shorter object (the length unit) end to end; understand that the length measurement of an object is the number of same-size length units that span it with no gaps or overlaps.",
+      "playable": true,
+      "rounds": 4,
+      "title": "How many units?",
+      "piece": "Unit tiles",
+      "glyph": "tile",
+      "activity": {
+        "engine": "length",
+        "mode": "units"
+      }
+    },
+    {
+      "order": 45,
+      "code": "1.MD.3",
+      "sheetCode": "1.MD.3",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Measurement & Data",
+      "domainId": "MD",
+      "statement": "Tell and write time in hours and half-hours using analog and digital clocks",
+      "playable": true,
+      "rounds": 4,
+      "title": "What time?",
+      "piece": "Habitat clock",
+      "glyph": "clock",
+      "activity": {
+        "engine": "clock",
+        "mode": "half"
+      }
+    },
+    {
+      "order": 46,
+      "code": "1.MD.4",
+      "sheetCode": "1.MD.4",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Measurement & Data",
+      "domainId": "MD",
+      "statement": "Organize, represent, and interpret data with up to three categories; ask and answer questions about the total number of data points, how many in each category, and how many more or less are in one category than in another.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Read the graph",
+      "piece": "Data board",
+      "glyph": "chart",
+      "activity": {
+        "engine": "graph",
+        "mode": "bar",
+        "cats": 3
+      }
+    },
+    {
+      "order": 47,
+      "code": "1.G.1",
+      "sheetCode": "1.G.1",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Geometry",
+      "domainId": "G",
+      "statement": "Distinguish between defining attributes (e.g., triangles are closed and three-sided) versus non-defining attributes (e.g., color, orientation, overall size); build an draw shapes to possess defining attributes.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Real triangles",
+      "piece": "Shape rule",
+      "glyph": "frame",
+      "activity": {
+        "engine": "shape",
+        "mode": "define"
+      }
+    },
+    {
+      "order": 48,
+      "code": "1.G.2",
+      "sheetCode": "1.G.2",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Geometry",
+      "domainId": "G",
+      "statement": "Compose two-dimensional shapes (rectangles, squares, trapezoids, triangles, half-circles, and quarter-circles) or three-dimensional shapes (cubes, right rectangular prisms, right circular ones, and right circular cylinders) to create a composite shape, and compose new shapes from the composite shape.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Make a new shape",
+      "piece": "Composite wall",
+      "glyph": "wall",
+      "activity": {
+        "engine": "shape",
+        "mode": "join"
+      }
+    },
+    {
+      "order": 49,
+      "code": "1.G.3",
+      "sheetCode": "1.G.3",
+      "grade": 1,
+      "gradeLabel": "1st grade",
+      "domain": "Geometry",
+      "domainId": "G",
+      "statement": "Partition circles and rectangles into two and four equal shares, describe the shares using the words halves, fourths, and quarters, and use the phrases half of, fourth of, and quarter of. Describe the whole as two of, or four of the shares. Understand for these examples that decomposing into more equal shares creates smaller shares.",
+      "playable": true,
+      "rounds": 4,
+      "title": "Halves and fourths",
+      "piece": "Shared window",
+      "glyph": "window",
+      "activity": {
+        "engine": "shape",
+        "mode": "partition",
+        "shares": [
+          2,
+          4
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#1a0f0a" />
+<title>Levels · Colonies</title>
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" href="icons/icon-192.png" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/app.css" />
+</head>
+<body data-page="levels">
+<a class="skip" href="#level-root">Skip to levels</a>
+<header class="topbar">
+  <a class="brand" href="index.html">Colonies</a>
+  <nav>
+    <a href="levels.html" aria-current="page">Levels</a>
+    <a href="habitat.html">Habitat</a>
+    <a href="about.html">Grown-ups</a>
+  </nav>
+</header>
+<main class="page" id="app">
+  <p class="eyebrow">The build order</p>
+  <h1>Levels</h1>
+  <p class="lede">Short rounds. Kindergarten and 1st grade are open, so you can start where a child needs to start. The highlighted one is next in the path.</p>
+  <div id="level-root"></div>
+</main>
+<script type="module" src="js/pages.js"></script>
+<script>
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
+</script>
+</body>
+</html>

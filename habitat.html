@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#1a0f0a" />
+<title>Habitat · Colonies</title>
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" href="icons/icon-192.png" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/app.css" />
+</head>
+<body data-page="habitat">
+<a class="skip" href="#habitat-root">Skip to the habitat</a>
+<header class="topbar">
+  <a class="brand" href="index.html">Colonies</a>
+  <nav>
+    <a href="levels.html">Levels</a>
+    <a href="habitat.html" aria-current="page">Habitat</a>
+    <a href="about.html">Grown-ups</a>
+  </nav>
+</header>
+<main class="page" id="app">
+  <p class="eyebrow">Mars</p>
+  <h1>The habitat</h1>
+  <p class="lede">The pod is down. Every other piece is earned by finishing a level. A miss does not take a piece away.</p>
+  <div id="habitat-root"></div>
+  <figure class="someday" id="someday">
+    <img src="hero-someday.jpg" alt="Kepler's sketch of a forest under glass, for someday" />
+    <figcaption>Someday. A forest under glass.</figcaption>
+  </figure>
+  <p><a class="cta" href="levels.html">Build the next piece</a></p>
+  <p><button type="button" class="quiet" id="clear">Clear this device</button></p>
+</main>
+<script type="module" src="js/pages.js"></script>
+<script>
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
+</script>
+</body>
+</html>
